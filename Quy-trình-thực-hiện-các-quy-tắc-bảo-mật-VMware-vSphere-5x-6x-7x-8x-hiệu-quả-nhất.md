@@ -1,3 +1,5 @@
+# Quy trình thực hiện các quy tắc bảo mật VMware vSphere hiệu quả nhất
+
 **Phần 1: Các quy tắc bảo mật**
 
 Bảo mật một môi trường ảo chạy VMware vSphere không đơn giản chỉ là chấp nhận các cài đặt và chính sách mặc định trong quá trình cài đặt. Mặc dù các cài đặt mặc định cung cấp các thiết lập một phần đã được củng cố, nhưng có nhiều cách để cải thiện chúng. Bằng cách tuân thủ các quy tắc bảo mật VMware tốt nhất, bạn có thể giúp bảo vệ cơ sở hạ tầng VMware của mình khỏi các mối đe dọa an ninh mạng, bao gồm cả các cuộc tấn công độc hại và những sai lầm không cẩn thận.
