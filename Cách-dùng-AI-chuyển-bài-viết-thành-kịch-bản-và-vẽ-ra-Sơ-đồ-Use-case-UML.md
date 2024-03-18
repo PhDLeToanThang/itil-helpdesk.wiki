@@ -1,5 +1,6 @@
-Phần 1. Lý thuyết
-Tham khảo: [[Blog - Use PlantUML in draw.io (drawio.com)]](https://www.drawio.com/blog/plantuml#:~:text=Insert%20a%20PlantUML%20diagram&text=In%20the%20draw.io%20editor,or%20Text)%20and%20click%20Insert.)
+**Phần 1. Lý thuyết:**
+
+_Tham khảo:_ [Use PlantUML in draw.io](https://www.drawio.com/blog/plantuml#:~:text=Insert%20a%20PlantUML%20diagram&text=In%20the%20draw.io%20editor,or%20Text)%20and%20click%20Insert)
 
 Với PlantUML trong draw.io bằng ứng dụng web của chúng tôi (app.diagrams.net), bạn có thể nhanh chóng vẽ sơ đồ UML từ mô tả văn bản. 
 Khi bạn nhập văn bản PlantUML, trình chỉnh sửa sơ đồ sẽ tự động bố trí và sắp xếp sơ đồ cho bạn, dựa trên mô tả và kiểu đầu ra bạn chọn. 
@@ -25,14 +26,15 @@ Khi bạn nhập PlantUML vào draw.io, hãy chọn loại kiểu sơ đồ bạ
 3.	Chọn định dạng đầu ra bạn muốn (SVG, PNG hoặc Văn bản) và nhấp vào Chèn.
 Sơ đồ của bạn sẽ được tạo và đặt trên khung vẽ dưới dạng hình ảnh. Bạn có thể thay đổi kích thước và xoay hình ảnh này cũng như gắn các đường nối vào đường viền bên ngoài của nó nhưng bạn không thể chỉnh sửa các hình dạng riêng lẻ.
 
-**Phần 2. Thực hành**
+**Phần 2. Thực hành:**
+
 **Bước 1.** Truy cập web: https://app.diagrams.net/
-Tạo 1 file draw.io template blank
-Vào menu Arrange > Insert > Advaned > PlantUML
+
+Tạo 1 file draw.io template blank Vào menu Arrange > Insert > Advaned > PlantUML
  
 ![image](https://github.com/PhDLeToanThang/itil-helpdesk/assets/106635733/ae515d62-c575-4975-9e1c-37cfc07fcd39)
 
-Xóa đoạn văn mẫu
+- Xóa đoạn văn mẫu:
  
 ![image](https://github.com/PhDLeToanThang/itil-helpdesk/assets/106635733/726083e5-9480-45e6-9333-d6e797f39370)
 
@@ -55,46 +57,87 @@ Cài đặt một giải pháp diệt virus và duy trì nó cập nhật.
 Không cho phép người dùng đăng nhập trực tiếp vào máy chủ máy chủ vCenter.
 
 ChatGPT sẽ gợi ý đoạn mã sau:
+
 @startuml
+
 start
+
 :Kiểm tra hệ thống vCenter Server;
+
 if (Hệ thống sử dụng địa chỉ IP tĩnh và tên máy chủ?) then (Đúng)
+
   :Xác minh đăng ký DNS nội bộ;
+
 else (Sai)
+
   :Cấu hình địa chỉ IP tĩnh và tên máy chủ;
+
   :Đăng ký DNS nội bộ;
+
 endif
+
 :Kiểm tra mật khẩu tài khoản vpxuser;
+
 if (Mật khẩu hết hạn sau 30 ngày?) then (Đúng)
+
   :Thay đổi cài đặt mật khẩu;
+
 else (Sai)
+
   :Kiểm tra cài đặt mật khẩu khác;
+
 endif
+
 :Kiểm tra cấu hình máy tính từ xa;
+
 if (Đang chạy trên Windows?) then (Đúng)
+
   :Đảm bảo cấu hình máy tính từ xa đảm bảo mức độ mã hóa cao nhất;
+
 else (Sai)
+
   :Kiểm tra cấu hình máy tính từ xa khác;
+
 endif
+
 :Kiểm tra cập nhật hệ điều hành;
+
 :Kiểm tra cài đặt bản vá bảo mật;
+
 :Kiểm tra giải pháp diệt virus;
+
 :Kiểm tra cập nhật giải pháp diệt virus;
+
 :Kiểm tra cấu hình nguồn thời gian;
+
 if (Đã cấu hình để đồng bộ với máy chủ thời gian?) then (Đúng)
+
   :Kiểm tra xác minh chứng chỉ;
+
 else (Sai)
+
   :Cấu hình nguồn thời gian để đồng bộ;
+
   :Kiểm tra xác minh chứng chỉ;
+
 endif
+
 :Kiểm tra quyền đăng nhập vào máy chủ vCenter;
+
 if (Không cho phép đăng nhập trực tiếp?) then (Đúng)
+
   :Kết thúc;
+
 else (Sai)
+
   :Vô hiệu hóa đăng nhập trực tiếp;
+
 endif
+
 stop
+
 @enduml
+
 Lưu ý: Sơ đồ trên chỉ mô tả các bước kiểm tra và hướng dẫn đối với từng tình huống bảo mật cụ thể. Các bước chi tiết hơn, chẳng hạn như cấu hình cụ thể hoặc cài đặt bản vá, có thể được thêm vào từng bước tương ứng.
 
 Chúng ta sẽ bấm nút copy đã mã plantuml trên và dán vào Draw.io ở màn chờ
